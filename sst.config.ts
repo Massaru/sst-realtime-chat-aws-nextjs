@@ -15,6 +15,11 @@ export default $config({
 
     new sst.aws.Nextjs("MyWeb", {
       link: [realtime],
+      transform: {
+        server(args, opts, name) {
+          args.runtime = "nodejs22.x";
+        },
+      },
     });
   },
 });
