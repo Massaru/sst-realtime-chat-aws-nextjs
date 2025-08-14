@@ -1,0 +1,71 @@
+.chat {
+  gap: 1rem;
+  width: 30rem;
+  display: flex;
+  padding: 1rem;
+  flex-direction: column;
+  border-radius: var(--border-radius);
+  background-color: rgba(var(--callout-rgb), 0.5);
+  border: 1px solid rgba(var(--callout-border-rgb), 0.3);
+}
+
+.messages {
+  padding-bottom: 0.125rem;
+  border-bottom: 1px solid rgba(var(--callout-border-rgb), 0.3);
+}
+.messages > div {
+  line-height: 1.1;
+  padding-bottom: 0.625rem;
+}
+
+.message-left {
+  text-align: left;
+  justify-content: flex-start;
+  display: flex;
+}
+
+.message-right {
+  text-align: right;
+  justify-content: flex-end;
+  display: flex;
+}
+
+.form {
+  display: flex;
+  gap: 0.625rem;
+}
+.form input {
+  flex: 1;
+  font-size: 0.875rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: calc(1rem - var(--border-radius));
+  border: 1px solid rgba(var(--callout-border-rgb), 1);
+}
+.form button {
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: calc(1rem - var(--border-radius));
+  background: linear-gradient(
+    to bottom right,
+    rgba(var(--tile-start-rgb), 1),
+    rgba(var(--tile-end-rgb), 1)
+  );
+  border: 1px solid rgba(var(--callout-border-rgb), 1);
+}
+.form button:active:enabled {
+  background: linear-gradient(
+    to top left,
+    rgba(var(--tile-start-rgb), 1),
+    rgba(var(--tile-end-rgb), 1)
+  );
+}
+
+.clientId {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
